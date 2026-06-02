@@ -1,0 +1,12 @@
+{
+  "name": "lab_12_ws_server",
+  "version": "1.0.0",
+  "description": "Example WebSocket server for Flutter local chat",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.13.0"
+  }
+}
